@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Vishal 👋
 
-<!--
-**vish-yadav/vish-yadav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Credit Risk Analyst actively building 
+projects in SQL and Python.
 
-Here are some ideas to get you started:
+**Currently working on:**
+- Loan Portfolio Risk Analysis
+- Financial health analysis of a company and its eligibility to get credit.
+**Skills:** Python (pandas) • MySQL • Data Cleaning 
+           • Credit Risk Concepts • Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open to:** Junior Analyst roles in Banks, 
+             NBFCs, Fintechs
